@@ -108,7 +108,7 @@ Total inventory weight per category
 
 
 `
-git clone https://github.com/Ujjwal-code-py/Data-analytics.git
+git clone https://github.com/HydraJoule/Zepto-Inventory-Data-analysis-
 cd Data-analytics/Zepto\ Inventory\ Data\ analysis\ \(SQL\)
 `
 
